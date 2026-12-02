@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="72" viewBox="0 0 440 72" role="img" aria-label="JARVIS profile status initialized">
+  <rect x="1" y="1" width="438" height="70" rx="8" fill="#071321" stroke="#00cfff" stroke-width="1.5"/>
+  <circle cx="27" cy="36" r="7" fill="#00cfff"/>
+  <circle cx="27" cy="36" r="12" fill="none" stroke="#00cfff" opacity=".35"/>
+  <text x="50" y="30" fill="#00cfff" font-family="monospace" font-size="12" letter-spacing="2">J.A.R.V.I.S. // PROFILE STATUS</text>
+  <text x="50" y="51" fill="#d6eaf8" font-family="monospace" font-size="15" font-weight="bold">INITIALIZED · READY TO BUILD</text>
+</svg>
